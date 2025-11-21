@@ -1,0 +1,325 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #ffe4f0 0, #fbe7ff 35%, #f6f6ff 70%, #fde6e6 100%);
+  color: #2b1b2b;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 10% 20%, rgba(255,255,255,0.4) 0, transparent 50%),
+                    radial-gradient(circle at 80% 0%, rgba(255,200,220,0.35) 0, transparent 55%),
+                    radial-gradient(circle at 0% 80%, rgba(210,210,255,0.35) 0, transparent 55%);
+  opacity: 0.9;
+  z-index: -1;
+}
+
+.hero {
+  padding: 2.5rem 1.5rem 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-inner {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+  backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+  font-size: clamp(2.3rem, 4vw, 3rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.hero p.subtitle {
+  font-size: 0.98rem;
+  max-width: 540px;
+  margin: 0 auto 1.75rem;
+  color: #6b4f6b;
+}
+
+.hero-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.music-btn {
+  border: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff9ac9, #ff6fa9);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  box-shadow: 0 10px 24px rgba(255, 60, 160, 0.35);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+}
+
+.music-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(255, 60, 160, 0.4);
+  filter: brightness(1.03);
+}
+
+.music-btn span.icon {
+  font-size: 1.1rem;
+}
+
+.hero-note {
+  font-size: 0.8rem;
+  color: #947394;
+}
+
+.hero-slider {
+  margin-top: 2rem;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  height: min(380px, 62vw);
+}
+
+.hero-slider .slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.hero-slider .slide.active {
+  opacity: 1;
+}
+
+.hero-slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-slider::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.32), transparent 50%);
+}
+
+/* Main content */
+
+main {
+  max-width: 1000px;
+  margin: 0 auto 4rem;
+  padding: 0 1.5rem;
+}
+
+section {
+  margin-top: 3rem;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 1.8rem;
+}
+
+.section-heading h2 {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #5a3b5a;
+}
+
+.section-heading p {
+  font-size: 0.9rem;
+  color: #8b6c8b;
+}
+
+.poems-grid {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .poems-grid {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  }
+}
+
+.poem-card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 18px;
+  padding: 1.4rem 1.6rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  backdrop-filter: blur(8px);
+}
+
+.poem-card h3 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  margin-bottom: 0.7rem;
+  color: #7b4c7b;
+}
+
+.poem-card p {
+  font-size: 0.92rem;
+  white-space: pre-line;
+}
+
+/* Korean snippet */
+
+.korean-box {
+  background: linear-gradient(145deg, rgba(255,255,255,0.95), rgba(255,232,248,0.9));
+  padding: 1.8rem 1.6rem;
+  border-radius: 20px;
+  box-shadow: 0 14px 32px rgba(0,0,0,0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.korean-box::before {
+  content: "♪";
+  position: absolute;
+  font-size: 6rem;
+  opacity: 0.05;
+  right: 1.4rem;
+  top: 0.4rem;
+}
+
+.korean-text {
+  font-size: 0.98rem;
+  margin-bottom: 1.2rem;
+  color: #3c243c;
+  white-space: pre-line;
+}
+
+.korean-english {
+  font-size: 0.86rem;
+  color: #6e536e;
+}
+
+/* Gallery */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.9rem;
+}
+
+.gallery-grid figure {
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  cursor: zoom-in;
+  box-shadow: 0 12px 26px rgba(0,0,0,0.08);
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.gallery-grid figure::after {
+  content: "Tap to view";
+  position: absolute;
+  left: 0.7rem;
+  bottom: 0.6rem;
+  font-size: 0.72rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(0,0,0,0.38);
+  color: #fff;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.gallery-grid figure:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-grid figure:hover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Lightbox */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 10, 20, 0.86);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 40;
+  padding: 1rem;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 95vw;
+  max-height: 85vh;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 1.1rem;
+  right: 1.2rem;
+  font-size: 1.4rem;
+  color: #fff;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.lightbox-close:focus {
+  outline: 2px solid #fff;
+}
+
+/* Closing note */
+
+.closing-note {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #7b5b7b;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  font-size: 0.72rem;
+  color: #aa86aa;
+  padding-bottom: 2rem;
+}

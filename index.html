@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For the One I Still Miss</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!--
+    NOTE: Replace "music.mp3" with a soft Korean love-song instrumental file.
+    Put the file in the same folder as this index.html and rename it to music.mp3,
+    or update the src attribute below.
+  -->
+  <div class="overlay"></div>
+  <audio id="bg-music" src="music.wav" loop></audio>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>For the One I Still Miss</h1>
+      <p class="subtitle">
+        This isn’t to make you feel guilty or to hold you back.
+        It’s just a quiet place to say: I miss you, and I’m grateful for us.
+      </p>
+      <div class="hero-controls">
+        <button id="music-toggle" class="music-btn" type="button">
+          <span id="music-icon" class="icon">▶️</span>
+          <span id="music-label">Play song</span>
+        </button>
+        <p class="hero-note">
+          Turn on the music &amp; scroll slowly. Every photo is a memory, every line a thank you.
+        </p>
+      </div>
+
+      <div class="hero-slider">
+        <div class="slide active">
+          <img src="images/photo1.jpeg" alt="Us together - memory 1" />
+        </div>
+        <div class="slide">
+          <img src="images/photo2.jpeg" alt="Us together - memory 2" />
+        </div>
+        <div class="slide">
+          <img src="images/photo3.jpeg" alt="Us together - memory 3" />
+        </div>
+        <div class="slide">
+          <img src="images/photo4.jpeg" alt="Us together - memory 4" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="poems">
+      <div class="section-heading">
+        <h2>Words I Never Said Out Loud</h2>
+        <p>Soft thoughts, quiet truths, and the kind of missing that’s full of gratitude.</p>
+      </div>
+      <div class="poems-grid">
+        <article class="poem-card">
+          <h3>Between Heartbeats</h3>
+          <p>Between one heartbeat and the next,
+your name still hums inside me—
+quiet, steady, unforgettable.
+I walk through my days
+with echoes of your laughter
+folded into every moment.
+I miss you gently,
+the way dawn misses the night
+before it turns to light.</p>
+        </article>
+
+        <article class="poem-card">
+          <h3>Where You Used to Stand</h3>
+          <p>There’s a space beside me
+where you used to stand—
+a soft imprint of memory
+that time hasn’t washed away.
+I don’t hold it with sorrow,
+just gratitude and longing.
+If the wind ever carries my thoughts to you,
+I hope they arrive warm,
+the way you always made me feel.</p>
+        </article>
+
+        <article class="poem-card">
+          <h3>Still</h3>
+          <p>The world moves on,
+yet a part of me stays still—
+in the place where your smile
+first taught me joy.
+Even now,
+when the night grows quiet,
+your name returns
+like a familiar song.
+I miss you—
+not painfully,
+but truthfully.</p>
+        </article>
+
+        <article class="poem-card">
+          <h3>If You Ever Wonder</h3>
+          <p>If you ever wonder
+whether someone out there thinks of you—
+I do.
+In the soft hours of morning,
+in the gentle hush before sleep.
+Not to pull you back,
+not to hold you still—
+only to honor
+what we once were.
+I miss you,
+and I hope the world is kind to you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="korean">
+      <div class="section-heading">
+        <h2>Under a Quiet Korean Sky</h2>
+        <p>A small verse, written like a lyric, for the nights I still think of you.</p>
+      </div>
+      <div class="korean-box">
+        <div class="korean-text">
+조용한 밤하늘 아래
+너를 생각하면 미소가 먼저 찾아와.
+멀어져도 내 마음은 아직 그때 그 자리,
+너와 나눈 웃음 속에 머물러.
+언젠가 이 노래가 네게 닿는다면,
+그땐 알겠지, 나는 아직 너를 그리워한다는 걸.
+        </div>
+        <div class="korean-english">
+Under the quiet night sky,
+when I think of you, a smile comes first.
+Even if we’re far apart, my heart is still back then,
+staying inside the laughter we shared.
+If someday this song reaches you,
+then you’ll know I still miss you.
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="section-heading">
+        <h2>Little Forever Moments</h2>
+        <p>Photos that time can’t erase, no matter where life takes us.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <img src="images/photo1.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo2.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo3.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo4.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo5.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo6.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo7.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo8.jpeg" alt="Memory together" />
+        </figure>
+              <figure>
+          <img src="images/photo9.jpeg" alt="Memory together" />
+        </figure>
+        <figure>
+          <img src="images/photo10.jpeg" alt="Memory together" />
+        </figure>
+</div>
+    </section>
+
+    <section id="note">
+      <p class="closing-note">
+        Thank you for every smile, every hug, every memory.
+        Even if our paths never cross again, I’ll always wish you happiness.
+      </p>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close image">✕</button>
+    <img id="lightbox-img" src="" alt="Full-size memory" />
+  </div>
+
+  <footer>
+    Made from a heart that still hopes you’re smiling somewhere.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
